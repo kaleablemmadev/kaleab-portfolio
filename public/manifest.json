@@ -1,15 +1,1 @@
-{
-  "short_name": "Kaleab.dev",
-  "name": "Kaleab Lemma Portfolio",
-  "icons": [
-    {
-      "src": "favicon.svg",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/svg+xml"
-    }
-  ],
-  "start_url": ".",
-  "display": "standalone",
-  "theme_color": "#C2410C",
-  "background_color": "#FAFAF9"
-}
+{"name":"Kaleab Lemma — Portfolio","short_name":"Kaleab","start_url":"/","display":"standalone","background_color":"#10110f","theme_color":"#10110f","icons":[{"src":"/favicon.svg","sizes":"any","type":"image/svg+xml"}]}
